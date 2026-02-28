@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyStock - Control de Inventario</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>StockFacil </h1>
+            <p>Gestión de productos en tiempo real</p>
+        </header>
+
+        <section class="add-product">
+            <input type="text" id="prod-name" placeholder="Nombre del producto">
+            <input type="number" id="prod-qty" placeholder="Cantidad inicial">
+            <button id="add-btn">Añadir al Inventario</button>
+        </section>
+
+        <section class="inventory">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Stock</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="inventory-body">
+                    </tbody>
+            </table>
+        </section>
+    </div>
+    <script src="script3.js"></script>
+</body>
+</html>

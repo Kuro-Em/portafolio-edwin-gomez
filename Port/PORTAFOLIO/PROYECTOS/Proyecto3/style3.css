@@ -1,0 +1,34 @@
+:root {
+    --dark: #2c3e50;
+    --success: #27ae60;
+    --warning: #f1c40f;
+    --danger: #e74c3c;
+}
+
+body { font-family: sans-serif; background: #ecf0f1; padding: 20px; }
+
+.container { max-width: 800px; margin: auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+
+header { text-align: center; margin-bottom: 30px; }
+
+.add-product { display: flex; gap: 10px; margin-bottom: 30px; }
+
+input { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+
+#add-btn { background: var(--dark); color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px; }
+
+table { width: 100%; border-collapse: collapse; }
+
+th, td { padding: 12px; border-bottom: 1px solid #ddd; text-align: left; }
+
+.status { font-weight: bold; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; }
+
+/* Estados dinámicos */
+.status-ok { background: #d4edda; color: var(--success); }
+.status-low { background: #fff3cd; color: #856404; animation: blink 1.5s infinite; }
+
+.action-btn { padding: 5px 10px; margin-right: 5px; cursor: pointer; border: none; border-radius: 3px; }
+.btn-sell { background: var(--warning); color: black; }
+.btn-delete { background: var(--danger); color: white; }
+
+@keyframes blink { 50% { opacity: 0.6; } }
