@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio | Desarrollador & Analista</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans leading-relaxed">
+
+    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto">
+        <h1 class="text-2xl font-bold text-blue-400">JD<span class="text-white">.dev</span></h1>
+        <div class="space-x-6 hidden md:block">
+            <a href="#proyectos" class="hover:text-blue-400 transition">Proyectos</a>
+            <a href="#habilidades" class="hover:text-blue-400 transition">Habilidades</a>
+            <a href="#contacto" class="bg-blue-600 px-4 py-2 rounded-lg hover:bg-blue-700 transition">Contacto</a>
+        </div>
+    </nav>
+
+    <header class="py-20 px-6 max-w-6xl mx-auto text-center md:text-left">
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+            <div>
+                <span class="text-blue-400 font-mono text-sm tracking-widest">HOLA, MI NOMBRE ES</span>
+                <h2 class="text-5xl md:text-7xl font-extrabold mt-2">Edwin Gomez <span class="text-blue-500">Soy.</span></h2>
+                <p class="mt-6 text-slate-400 text-lg max-w-lg">
+                    Desarrollador Web y Técnico en Asistente en Análisis y Desarrollo de Software. 
+                    <span class="text-white">Actualmente Cursándome en Inteligencia Artificial</span> para crear soluciones que no solo funcionen, sino que piensen.
+                </p>
+                <div class="mt-8 space-x-4">
+                    <a href="#proyectos" class="border border-blue-400 text-blue-400 px-6 py-3 rounded-md hover:bg-blue-400/10 transition">Ver Proyectos</a>
+                    <a href="https://github.com/tu-usuario" class="text-slate-300 hover:text-white"><i class="fab fa-github fa-2x align-middle"></i></a>
+                </div>
+            </div>
+            <div class="hidden md:block">
+                <div class="w-80 h-80 bg-blue-600/20 rounded-2xl border-2 border-blue-500/30 flex items-center justify-center mx-auto rotate-3">
+                    <i class="fas fa-code text-9xl text-blue-500/50"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="habilidades" class="py-20 bg-slate-800/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h3 class="text-3xl font-bold mb-12 text-center underline decoration-blue-500 underline-offset-8">Mis Superpoderes</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 bg-slate-900 rounded-xl border border-slate-700">
+                    <i class="fas fa-layer-group text-blue-400 text-3xl mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Desarrollo Web</h4>
+                    <p class="text-slate-400 text-sm">HTML5, CSS3, JavaScript, React. Creación de interfaces rápidas y responsivas.</p>
+                </div>
+                <div class="p-6 bg-slate-900 rounded-xl border border-slate-700">
+                    <i class="fas fa-microchip text-purple-400 text-3xl mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Inteligencia Artificial</h4>
+                    <p class="text-slate-400 text-sm">Ingeniería rápida, integración de APIs de IA (Estoy realizando un Curso en IA).</p>
+                </div>
+                <div class="p-6 bg-slate-900 rounded-xl border border-slate-700">
+                    <i class="fas fa-chart-line text-green-400 text-3xl mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Análisis de Software</h4>
+                    <p class="text-slate-400 text-sm">Diagramación y bases de datos SQL.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="py-20 max-w-6xl mx-auto px-6">
+        <h3 class="text-3xl font-bold mb-12 text-center underline decoration-blue-500 underline-offset-8">Proyectos Destacados</h3>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            
+            <div class="group bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 hover:border-blue-500 transition-all duration-300 shadow-xl">
+                <div class="p-8 text-center">
+                    <div class="w-16 h-16 bg-blue-500/20 text-blue-400 rounded-full flex items-center justify-center mx-auto mb-6 text-3xl">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-3">PaisaBudget</h4>
+                    <p class="text-slate-400 text-sm mb-6">Gestión de gastos personales con almacenamiento local (LocalStorage) y lógica de finanzas.</p>
+                    <a href="PROYECTOS/Proyecto1/INDEX.HTML" class="inline-block w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-lg transition">Probar App</a>
+                </div>
+            </div>
+
+            <div class="group bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 hover:border-blue-500 transition-all duration-300 shadow-xl">
+                <div class="p-8 text-center">
+                    <div class="w-16 h-16 bg-orange-500/20 text-orange-400 rounded-full flex items-center justify-center mx-auto mb-6 text-3xl">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-3">FoodFinder</h4>
+                    <p class="text-slate-400 text-sm mb-6">Consumo de APIs asíncronas para buscar recetas internacionales en tiempo real.</p>
+                    <a href="PROYECTOS/Proyecto2/index2.html" class="inline-block w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-lg transition">Probar App</a>
+                </div>
+            </div>
+
+            <div class="group bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 hover:border-blue-500 transition-all duration-300 shadow-xl">
+                <div class="p-8 text-center">
+                    <div class="w-16 h-16 bg-green-500/20 text-green-400 rounded-full flex items-center justify-center mx-auto mb-6 text-3xl">
+                        <i class="fas fa-boxes-packing"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-3">EasyStock</h4>
+                    <p class="text-slate-400 text-sm mb-6">Sistema de control de inventario con alertas dinámicas y manejo de estados críticos.</p>
+                    <a href="PROYECTOS/Proyecto3/index3.html" class="inline-block w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-lg transition">Probar App</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contacto" class="py-10 text-center border-t border-slate-800">
+        <p class="text-slate-500 text-sm">© 2026 Edwin Gomez - Medellín, Colombia</p>
+    </footer>
+
+</body>
+</html>
